@@ -23,7 +23,7 @@ export const projects: readonly Project[] = [
     stack: ["Python", "OpenCV", "NumPy", "Projective geometry"],
     status: "coursework",
     image: { src: "/assets/project-images/vehicle-detection.png", alt: "Vehicle detection visualization" },
-    href: "https://github.com/sujatachaudhury/self-supervised-denoising"
+    href: "https://github.com/sujatachaudhury/vehicle-detection" 
   },
   {
     id: "survival",
@@ -41,7 +41,7 @@ export const projects: readonly Project[] = [
     stack: ["Python", "TensorFlow", "Docker"],
     status: "coursework",
     image: { src: "/assets/project-images/self-supervised-denoising.png", alt: "Self Supervised Denoising Methods Comparison" },
-    href: "https://github.com/sujatachaudhury/vehicle-detection"
+    href: "https://github.com/sujatachaudhury/self-supervised-denoising"
   },
   // {
   //   id: "mars",
